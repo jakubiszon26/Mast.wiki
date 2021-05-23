@@ -32,7 +32,7 @@ jakub@jakubiszon:~/Pulpit/Mast$ /home/jakub/Qt/6.0.4/gcc_64/bin/./qmake -v
 QMake version 3.1
 Using Qt version 6.0.4 in /home/jakub/Qt/6.0.4/gcc_64/lib
 ```
-2.3. Finally generate Makefile 
+2. Generate Makefile 
 ```bash
 qmake
 ```
