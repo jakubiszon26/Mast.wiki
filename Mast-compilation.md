@@ -32,45 +32,6 @@ jakub@jakubiszon:~/Pulpit/Mast$ /home/jakub/Qt/6.0.4/gcc_64/bin/./qmake -v
 QMake version 3.1
 Using Qt version 6.0.4 in /home/jakub/Qt/6.0.4/gcc_64/lib
 ```
-2.1. Interprate files as files to be built
-```bash
-qmake -project
-```
-2.2. Edit Mast.pro file
-You should append ```QT += widgets``` under ```INCLUDEPATH += .```
-
-Example Mast.pro:
-```pro
-TEMPLATE = app
-TARGET = Mast
-INCLUDEPATH += .
-QT += widgets
-
-HEADERS += apt_preferences.h \
-           bootloader.h \
-           hardware_info.h \
-           hostname.h \
-           mastwindow.h \
-           services_manager.h \
-           system_info_form.h
-FORMS += apt_preferences.ui \
-         bootloader.ui \
-         hardware_info.ui \
-         hostname.ui \
-         mastwindow.ui \
-         services_manager.ui \
-         system_info_form.ui
-SOURCES += apt_preferences.cpp \
-           bootloader.cpp \
-           hardware_info.cpp \
-           hostname.cpp \
-           main.cpp \
-           mastwindow.cpp \
-           services_manager.cpp \
-           system_info_form.cpp
-RESOURCES += assets.qrc
-TRANSLATIONS += Mast_en_US.ts
-```
 2.3. Finally generate Makefile 
 ```bash
 qmake
