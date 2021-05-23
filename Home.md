@@ -4,7 +4,7 @@ Mast is a program that is used for easy configuration and management of the syst
 
 The user section documentation covers the following topics in more detail:
 - [Mast Compilation](https://github.com/jakubiszon26/Mast/wiki/Mast-compilation)
-- [Mast Installation](https://github.com/jakubiszon26/Mast/wiki/Mast-installation]
+- [Mast Installation](https://github.com/jakubiszon26/Mast/wiki/Mast-installation)
 - How to do certain things in Mast
 - Future plans related to the development of Mast
 - How to contribute to the Mast
