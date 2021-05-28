@@ -17,6 +17,8 @@ chmod +x Mast
 ```
 4. Authenticate with your password and Mast is ready to go
 
+You can add Mast.sh to your start menu
+
 # If the mast was compiled
 If the mast was compiled from its source code then there is no script that runs it through pkexec. Thanks to pkexec you can authorize access to permissions via gui. This allows you to run the script (file with .sh) directly through the nemo file manager that comes with the cinnamon desktop environment. The script also gives you the ability to include Mast in the start menu.
 
